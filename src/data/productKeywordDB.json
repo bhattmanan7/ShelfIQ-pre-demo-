@@ -1,0 +1,62 @@
+[
+  {
+    "keywords": ["headphone", "headphones", "earphone", "earphones", "audio", "wireless", "bluetooth"],
+    "product": { "name": "Wireless Bluetooth Headphones", "category": "Electronics", "price": "2999", "cost_price": "1600", "confidence": 95 }
+  },
+  {
+    "keywords": ["mouse", "computer mouse", "gaming mouse"],
+    "product": { "name": "Gaming Mouse", "category": "Electronics", "price": "1499", "cost_price": "750", "confidence": 90 }
+  },
+  {
+    "keywords": ["keyboard", "computer keyboard", "mechanical keyboard"],
+    "product": { "name": "Mechanical Keyboard", "category": "Electronics", "price": "6499", "cost_price": "3800", "confidence": 90 }
+  },
+  {
+    "keywords": ["phone", "mobile phone", "smartphone", "cell phone"],
+    "product": { "name": "Smartphone", "category": "Electronics", "price": "24999", "cost_price": "18500", "confidence": 85 }
+  },
+  {
+    "keywords": ["laptop", "notebook", "computer", "notebook computer"],
+    "product": { "name": "Laptop Computer", "category": "Electronics", "price": "69999", "cost_price": "52000", "confidence": 88 }
+  },
+  {
+    "keywords": ["lamp", "desk lamp", "light", "lighting", "nightstand"],
+    "product": { "name": "LED Desk Lamp", "category": "Home & Garden", "price": "799", "cost_price": "350", "confidence": 85 }
+  },
+  {
+    "keywords": ["mug", "cup", "coffee mug", "tea cup"],
+    "product": { "name": "Coffee Mug", "category": "Home & Garden", "price": "299", "cost_price": "120", "confidence": 90 }
+  },
+  {
+    "keywords": ["chair", "office chair", "desk chair", "dining chair"],
+    "product": { "name": "Office Chair", "category": "Home & Garden", "price": "7499", "cost_price": "4200", "confidence": 80 }
+  },
+  {
+    "keywords": ["bottle", "water bottle", "sports bottle"],
+    "product": { "name": "Water Bottle", "category": "Sports", "price": "499", "cost_price": "220", "confidence": 85 }
+  },
+  {
+    "keywords": ["ball", "sports ball", "basketball", "soccer ball"],
+    "product": { "name": "Sports Ball", "category": "Sports", "price": "899", "cost_price": "420", "confidence": 80 }
+  },
+  {
+    "keywords": ["book", "notebook", "paper", "document"],
+    "product": { "name": "Notebook", "category": "General", "price": "79", "cost_price": "30", "confidence": 75 }
+  },
+  {
+    "keywords": ["pen", "pencil", "writing instrument", "marker"],
+    "product": { "name": "Ballpoint Pen", "category": "General", "price": "20", "cost_price": "7", "confidence": 70 }
+  },
+  {
+    "keywords": ["apple", "granny smith", "red delicious", "green apple", "fruit"],
+    "product": { "name": "Apple", "category": "Food & Beverages", "price": "120", "cost_price": "70", "confidence": 90 }
+  },
+  {
+    "keywords": ["banana", "banana peel", "yellow fruit"],
+    "product": { "name": "Banana", "category": "Food & Beverages", "price": "60", "cost_price": "30", "confidence": 85 }
+  },
+  {
+    "keywords": ["orange", "tangerine", "citrus"],
+    "product": { "name": "Orange", "category": "Food & Beverages", "price": "100", "cost_price": "55", "confidence": 85 }
+  }
+]

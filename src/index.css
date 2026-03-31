@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 180 65% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 60% 85%;
+    --secondary-foreground: 220 20% 15%;
+
+    --muted: 210 25% 95%;
+    --muted-foreground: 220 20% 35%;
+
+    --accent: 190 60% 80%;
+    --accent-foreground: 220 20% 15%;
+
+    --destructive: 2 80% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 175 75% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 90% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 90%;
+    --ring: 180 70% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 205 45% 12%;
+    --sidebar-foreground: 220 15% 95%;
+    --sidebar-primary: 175 75% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 190 70% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 205 40% 16%;
+    --sidebar-ring: 180 70% 55%;
+  }
+
+  .dark {
+    --background: 220 20% 7%;
+    --foreground: 220 10% 95%;
+    --card: 220 20% 10%;
+    --card-foreground: 220 10% 95%;
+    --popover: 220 20% 10%;
+    --popover-foreground: 220 10% 95%;
+    --primary: 220 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 20% 16%;
+    --secondary-foreground: 220 10% 90%;
+    --muted: 220 20% 16%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 220 20% 16%;
+    --accent-foreground: 220 10% 95%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 220 70% 55%;
+    --sidebar-background: 220 25% 6%;
+    --sidebar-foreground: 220 10% 80%;
+    --sidebar-primary: 220 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 12%;
+    --sidebar-accent-foreground: 220 10% 90%;
+    --sidebar-border: 220 20% 12%;
+    --sidebar-ring: 220 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-image:
+      radial-gradient(circle at 12% 16%, rgba(59, 130, 246, 0.72), transparent 18%),
+      radial-gradient(circle at 82% 18%, rgba(16, 185, 129, 0.58), transparent 16%),
+      radial-gradient(circle at 28% 78%, rgba(56, 189, 248, 0.35), transparent 18%),
+      linear-gradient(135deg, rgba(59, 130, 246, 0.32), rgba(16, 185, 129, 0.22), rgba(14, 165, 233, 0.20));
+    background-attachment: fixed;
+    background-size: 320% 320%, 260% 260%, 280% 280%, 140% 140%;
+    animation: gradient-move 18s ease infinite;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.30), transparent 16%),
+      radial-gradient(circle at 80% 12%, rgba(34, 211, 238, 0.18), transparent 18%),
+      radial-gradient(circle at 55% 75%, rgba(16, 185, 129, 0.24), transparent 22%);
+    opacity: 0.95;
+    mix-blend-mode: screen;
+    animation: glow-shift 35s linear infinite;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.12) 1px, transparent 1px);
+    background-size: 16px 16px;
+    opacity: 0.45;
+    mix-blend-mode: overlay;
+  }
+}
+
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 60%, 100% 40%, 0% 100%, 0% 0%;
+  }
+  50% {
+    background-position: 100% 40%, 0% 100%, 100% 0%, 100% 100%;
+  }
+  100% {
+    background-position: 0% 60%, 100% 40%, 0% 100%, 0% 0%;
+  }
+}
+
+@keyframes glow-shift {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(8px, -8px) scale(1.03);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+@keyframes blob {
+  0%,
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(24px, -18px) scale(1.06);
+  }
+  66% {
+    transform: translate(-16px, 22px) scale(0.95);
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 shadow-sm;
+  }
+
+  .animate-blob {
+    animation: blob 18s ease-in-out infinite;
+  }
+
+  .animate-blob-delay {
+    animation-delay: 4s;
+  }
+}
